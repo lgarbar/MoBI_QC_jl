@@ -22,10 +22,6 @@ MoBI_QC_jl/
 ├── ecg_qc.jl           # ECG quality control module
 ├── eda_qc.jl           # EDA quality control module
 ├── et_qc.jl            # Eye-tracking quality control module
-├── ecg_qc.py           # Original Python implementation (reference)
-├── eda_qc.py           # Original Python implementation (reference)
-├── et_qc.py            # Original Python implementation (reference)
-├── utils.py            # Original Python implementation (reference)
 └── README.md           # This file
 ```
 
